@@ -11,6 +11,10 @@ i_{d}[A] = g_{m}v_{gs}
 $$
 - Gdzie g_m to *transkoduktancja* wyrażana wzorem ([[Pochodna cząstkowa]])
 $$
-g_{m} = \frac{\partial I_{d}}{\partial U_{gs}} (U_{gs} \text{ prądu stałego})
+g_{m} = \frac{\partial I_{D}}{\partial U_{GS}} (U_{gs} \text{ prądu stałego})
 $$
 - A v_gs to *amplituda* zmian [[Sygnał|sygnału]]
+- Przy zakresie triodowym występuje również równolegle polączony [[Rezystor|rezystor]] o wartości
+$$
+r_{s} = \frac{\partial U_{DS}}{\partial I_{D}}
+$$

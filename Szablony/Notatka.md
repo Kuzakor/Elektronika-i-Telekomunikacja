@@ -1,5 +1,5 @@
 ---
 Czas stworzenia: "{{date}}"
 ---
-#telekomunikacja
+#Przetwarzanie_sygnałów 
 # Definicja

@@ -3,7 +3,7 @@ Czas stworzenia: "2026-11-14"
 ---
 #telekomunikacja
 # Definicja
-- System telekomunikacyjny służący do przekazywania [[Sygnał|sygnałów]] składa się z następujących elementów (kolejność zachowana)
+- [[System]] telekomunikacyjny służący do przekazywania [[Sygnał|sygnałów]] składa się z następujących elementów (kolejność zachowana)
 1. Źródło informacji
 2. [[Nadajnik]]
 3. [[Kanał telekomunikacyjny]]

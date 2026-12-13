@@ -12,7 +12,7 @@ Czas stworzenia: "2026-11-12"
 	- Wymagają bibliotek przetwarzania równoległego
 - Wysokiej dostępnośći
 	- Ma na celu zabezpieczenie systemu (np. bankowego) przed upadkiem
-	- Jeżeli jeden serwer/komputer padnie to obsługę przejmie inny i system będzie cały czas on-line.
+	- Jeżeli jeden serwer/komputer padnie to obsługę przejmie inny i [[System]] będzie cały czas on-line.
 - Równoważenie obciążenia
 	- Każdy komputer może wykonywać różne operacje ale wszystkie z sobą wspołpracują
 	- Uzywa przy np 
@@ -21,9 +21,9 @@ Czas stworzenia: "2026-11-12"
 		- NNTP
 		- DNS
 # Budowa
-- *Węzeł obliczeniowy*
-- *Węzeł zarządzający*
-- *Węzeł obsługujący [[System plików]]*
+- *[[Węzeł]] obliczeniowy*
+- *[[Węzeł]] zarządzający*
+- *[[Węzeł]] obsługujący [[System plików]]*
 - *Sieć*
 ### Model SSI
 - Użytkownik widzi klaster jako jeden wielki komputer

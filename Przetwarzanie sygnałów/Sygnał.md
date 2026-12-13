@@ -18,5 +18,5 @@ Czas stworzenia: "2026-04-16"
 		- Prawie okresowe
 		- Poza okresowe
 # Najważniejsze sygnały
-- [[Jedynka Heavisidea]]
+- [[Jedynka Heavisidea (skok jednostkowy)]]
 - Implus diraca zwany też [[Delta Diraca|deltą diraca]]

@@ -27,6 +27,10 @@ Czas stworzenia: "2026-11-03"
 22. Multipleksacja łącz
 23. Przetwonik analogowo-cyfrowy po co jest
 24. Model systemowej transimisji cyfrowej
+25. Okno telekomunikacyjne
+26. DWDM (Dense Wavelength Division Multiplexing)
+27. CWDM (Coarse Wavelength Division Mulitplexing)
+28. EON
 
 # Uwagi
 1. Brak zadań obliczeniowych - sama teoria

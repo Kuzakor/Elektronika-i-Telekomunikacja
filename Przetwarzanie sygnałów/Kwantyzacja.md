@@ -16,6 +16,10 @@ Czas stworzenia: "2026-10-28"
 - *przetwarzanie równoległe* - ustalenie które komparatory zwróciły jaki stan logiczny na wyjściach
 - *delta-sigma*  - kwantyzacja w bloku filtracji cyfrowej poprzez ograniczanie rodzielczosci liczb danych wynikowych
 - [[Kwantyzator liniowy]]
+- [[Kwantyzator jednobitowy bez przejścia przez zero]]
+- [[Kwantyzator z przejściem przez zero i bez przejścia przez zero]]
+- [[Błędy rzeczywistych kwantyzatorów]]
+- [[Kwantyzator nieliniowy]]
 ### Kodowanie skwantowanych słów (wartości)
 - Kodowanie odbywa sie przeważnie w 
 	- [[Zamiana systemu dziesiętnego na inny system liczbowy|naturalnym kodzie binarnym]]

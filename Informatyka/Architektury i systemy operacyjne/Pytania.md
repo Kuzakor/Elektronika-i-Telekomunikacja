@@ -1,8 +1,5 @@
 ---
 Czas stworzenia: 2026-11-12
-sw-due: 2026-11-18
-sw-interval: 1
-sw-ease: 2.5
 ---
 #informatyka #architektury_systemy
 # Uwagi

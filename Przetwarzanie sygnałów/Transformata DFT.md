@@ -26,7 +26,7 @@ $$
 - A następnie wymnożenie jej przez [[Wektor|wektor]] oryginalnego sygnału
 # Właściwośći
 - Liniowa
-### Dualna
+### Dualna  [[Zawinięcie i decymacja]]
 $$
 x_{N}[n] \Leftrightarrow X_{N}[k]
 $$
@@ -41,7 +41,7 @@ $$
 $$
 \tilde{x}_{N}[-n] = x_{n}[-n \text{{mod}} N|]
 $$
-### Przesunięcie w dziedzinie czasu (bardzo podobne do FT)
+### Przesunięcie cykliczne w dziedzinie czasu (bardzo podobne do FT)
 $$
 x_{N}[(n-n_{0})\text{modN}] \Leftrightarrow e^{-j\frac{2\pi}{N}kn_{0}}X_{n}[k]
 $$

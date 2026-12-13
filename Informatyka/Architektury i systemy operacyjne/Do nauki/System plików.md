@@ -4,7 +4,7 @@ Czas stworzenia: "2026-11-13"
 #architektury_systemy #informatyka 
 # Definicja
 - Systemem plików zarządza [[System operacyjny|system operacyjny]] i *przeważnie* znajduje się on w [[Zarządzanie pamięcią pomocniczą (SO)|pamięci pomocniczej]] ([[Zarządzanie pamięcią pomocniczą (SO)]]) ale czasem zdarza się że jest on w [[Pamięć operacyjna|pamięci operacyjnej]] (Systemy live)
-- Każdy system plików składa się z dwóch części:
+- Każdy [[System]] plików składa się z dwóch części:
 	- Faktycznych plików
 	- Struktury katalogowej - opisu plików
 ## Metody dostępu do plików

@@ -6,11 +6,11 @@ Czas stworzenia: "2026-11-10"
 - Typowa sieć telekomunikacyjna składa się z nastęujących elementów (kolejność przesyłania)
 - [[Multiplekser]]
 $$
-\text{Wezęł komutacyjny} \Rightarrow \text{Węzeł sieci transmisyjnej} \Rightarrow \text{Multiplexer} \Rightarrow 
+\text{Wezęł komutacyjny} \Rightarrow \text{[[Węzeł]] sieci transmisyjnej} \Rightarrow \text{Multiplexer} \Rightarrow 
 $$
 $$
 \Rightarrow \text{Trakt linowy} \Rightarrow
 $$
 $$
-\Rightarrow \text{Demultiplekser} \Rightarrow \text{Węzeł sieci transmisyjnej} \Rightarrow \text{Węzeł komutacyjny}
+\Rightarrow \text{Demultiplekser} \Rightarrow \text{[[Węzeł]] sieci transmisyjnej} \Rightarrow \text{[[Węzeł]] komutacyjny}
 $$

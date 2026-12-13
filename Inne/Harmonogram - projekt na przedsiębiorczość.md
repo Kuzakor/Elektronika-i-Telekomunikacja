@@ -16,8 +16,8 @@ Czas stworzenia: "2026-05-05"
 	1. Skrzynia manulana 6 biegów
 	2. Sprzęgło cierne
 	3. Hamulce tarczowe
-	4. System ABS
-	5. System kontrolii trakcjii
+	4. [[System]] ABS
+	5. [[System]] kontrolii trakcjii
 4. Zaprojektować wnętrze i zewnętrze samochodu
 	1. Wygląd zewnętrzny inspirowany samochodami z lat 90 i 80
 	2. Ekran w środku chowany lub całkowity brak ekranu, jedynie proste radio.

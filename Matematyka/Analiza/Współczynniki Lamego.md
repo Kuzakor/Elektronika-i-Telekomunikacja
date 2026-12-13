@@ -7,7 +7,7 @@ Czas stworzenia: "2026-03-24"
 - [[Współrzędne walcowe]]
 - [[Współrzędne sferyczne]]
 - [[Współrzędne biegunowe]]
-- Najpierw musimy zastanowić się które wartości faktycznie pokazują nam *wielkość* danego obiektu i odpowiednio dostosować [[Róniczki|różniczki]]
+- Najpierw musimy zastanowić się które wartości faktycznie pokazują nam *wielkość* danego obiektu i odpowiednio dostosować [[Różniczki|różniczki]]
 - Następnie musimy dane działanie przekształcić wykorzystując otrzymane różniczki.
 - Iloczyn wszystkich tych przekształceń jest równy [[Jakobian|jakobianowi]] danych współrzędnych
 # Przykład dla współrzędnych sferycznych

@@ -7,7 +7,7 @@ Czas stworzenia: "2026-11-11"
 - Aby zapisać liczbę w tym formacie musimy poznać jej *wykładnik dwójkowy* oraz *mantysę*
 - [[Zamiana systemu dziesiętnego na inny system liczbowy]]
 - [[Standardy w sieci telekomunikacyjnej|Standard ustanowiony przez IEEE]] o nazwie IEEE 754
-- System te ma ograniczenia, zapis dwójkowy ułamka bardzo często się nie kończy i jest ucinany co skutkuje błedami w obliczeniach.
+- [[System]] te ma ograniczenia, zapis dwójkowy ułamka bardzo często się nie kończy i jest ucinany co skutkuje błedami w obliczeniach.
 # Wzór
 $$
 (a \cdot10^b)_{10} \implies (c\cdot2^w)_{2} \implies 1,m \cdot 2^w

@@ -4,7 +4,7 @@ Czas stworzenia: "2026-05-26"
 #matematyka #analiza 
 # Definicja
 - Jest to [[Równania rózniczkowe|równanie różniczkowe]] w którym zmienne są skolerowane zwykłym mnożeniem/dzieleniem
-- Aby je rozwiązać rozdzielmy zmienne do odpowiednich [[Róniczki|różniczek]] i [[Całka|całkujemy]]
+- Aby je rozwiązać rozdzielmy zmienne do odpowiednich [[Różniczki|różniczek]] i [[Całka|całkujemy]]
 - Czasem trzeba zrobić odpowiednie założenia
 - [[Pochodna]]
 - [[Funkcja]]

@@ -3,7 +3,7 @@ Czas stworzenia: "2026-10-22"
 ---
 #Anteny_i_propagacja_fal #Propagacja 
 # Definicja
-- Opisuje propagację fali powierzchniowej która jest rodzajem [[Fala przyziemna|fali przyziemnej]]. 
+- Opisuje propagację *fali powierzchniowej* która jest rodzajem [[Fala przyziemna|fali przyziemnej]]. 
 - Jest to [[Elektromagnetyczna fala płaska|fala]] której anteny znajdują sie kika razy wyżej niż długość tej fali (przeważnie 10 razy)
 - Wynikiem tego jest [[Liczby zespolone|zespolone]] ([[Metoda wskazowa|wskaz]]) pola [[Pole elektryczne|elektrycznego]] anteny odbiorczej
 -  W - [[Współczynnik osłabienia]]

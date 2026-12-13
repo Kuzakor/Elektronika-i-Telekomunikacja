@@ -1,9 +1,10 @@
 ---
 Czas stworzenia: "2026-04-16"
 ---
-#obwody #fizyka 
+#obwody #fizyka #Przetwarzanie_sygnałów 
 # Definicja
 - Jest to najprostrzy możliwy [[Sygnał|sygnał]] opsiany następuącym wzorem
+- [[Funkcja]]
 # Wzór
 $$
 \mathbb{1} (t) = \begin{cases} 1, \space\space \space t>0  \\

@@ -3,7 +3,7 @@ Czas stworzenia: "2026-10-06"
 ---
 #Przetwarzanie_sygnałów 
 # Definicja
-- Jest to sposób na przedstawienie [[Sygnał|sygnału]] za pomocą sumy wyskalowanych [[Jedynka Heavisidea|jedynek heavisidea]]
+- Jest to sposób na przedstawienie [[Sygnał|sygnału]] za pomocą sumy wyskalowanych [[Jedynka Heavisidea (skok jednostkowy)|jedynek heavisidea]]
 # Przykład
 $$
 x[n]  = 4,3,5,7,1
