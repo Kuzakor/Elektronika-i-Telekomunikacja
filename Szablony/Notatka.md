@@ -1,5 +1,5 @@
 ---
 Czas stworzenia: "{{date}}"
 ---
-#Przetwarzanie_sygnałów 
+#informatyka #mikrokontrolery
 # Definicja

@@ -31,6 +31,9 @@ Czas stworzenia: "2026-11-03"
 26. DWDM (Dense Wavelength Division Multiplexing)
 27. CWDM (Coarse Wavelength Division Mulitplexing)
 28. EON
+29. TDM
+30. PSTN
+31. [[PCM (Modulacja impulsowo-kodowa)]]
 
 # Uwagi
 1. Brak zadań obliczeniowych - sama teoria

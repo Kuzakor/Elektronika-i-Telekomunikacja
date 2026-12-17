@@ -7,4 +7,4 @@ Czas stworzenia: "2026-12-11"
 - Składa się z [[Przerzutnik|przerzutnika]] ([[Rejestr|Rejestrów]])
 - Bardzo trudne w technice analogowej
 - Opóźnienie o niecałkowitą część odstępu próbkowania wymaga interpolacji [[[Sygnał|sygnału]] czyli [[Filtr aktywny|filtru]] *ułamkowoopóźniającego*
-- 
+- [[Transformata Z]]
